@@ -7,8 +7,8 @@ or server-side code:
 
     var cjs = require("PATH/TO/cjs");
 
-All of ConstraintJS's functionality is accessed through the global cjs object. The cjs.noConflict() function allows developers to change the name of the ConstraintJS global object if there is a name conflict. For example:
+All of ConstraintJS's functionality is accessed through the global `cjs` object. The cjs.noConflict() function allows developers to change the name of the ConstraintJS global object if there is a name conflict. For example:
 
     var ConstraintJS = cjs.noConflict();
 
-Places all of the ConstraitnJS functionality into the ConstraintJS variable and resets the cjs variable to its previous value.
+Places all of the ConstraintJS functionality into the `ConstraintJS` variable and resets the `cjs` variable to its previous value.
