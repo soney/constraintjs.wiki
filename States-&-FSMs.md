@@ -49,3 +49,6 @@ var color = cjs(my_fsm, {
                "idle":    "black", 
                "myhover": "yellow"
             });
+[Next: Templates](Templates)
+
+[Previous: Map Constraints](Map-Constraints)
