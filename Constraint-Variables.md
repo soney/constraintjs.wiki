@@ -38,3 +38,5 @@ In this case, `.add()` is a built-in function that creates a new constrainable v
 
 For a full list, see the [cjs.Constraint API docs](http://cjs.from.so/api.html#cjs.Constraint).
 
+[Next: ConstraintJS Internals](ConstraintJS-Internals)
+
