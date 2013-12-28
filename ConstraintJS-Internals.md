@@ -1,10 +1,10 @@
 ConstraintJS automatically detects and manages dependencies (relationships) between constrainable variables. For instance, in the previous code snippet, a dependency from x to y was established, which we will illustrate conceptually with an arrow from variable `x` to `y`:
 
-
+***
 ![y depends on x](http://cjs.from.so/guide/images/x_to_y_dependency.png)
 
 **`y` depends on `x` (think of `x`'s value as flowing to `y`)**
-
+***
 
 This dependency lets ConstraintJS know that whenever x changes, ConstraintJS knows that y has also changed. When we call:
 
