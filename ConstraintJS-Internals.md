@@ -2,7 +2,8 @@ ConstraintJS automatically detects and manages dependencies (relationships) betw
 
 
 ![y depends on x](http://cjs.from.so/guide/images/x_to_y_dependency.png)
-`y` depends on `x` (think of `x`'s value as flowing to `y`)
+
+**`y` depends on `x` (think of `x`'s value as flowing to `y`)**
 
 
 This dependency lets ConstraintJS know that whenever x changes, ConstraintJS knows that y has also changed. When we call:
@@ -12,7 +13,8 @@ This dependency lets ConstraintJS know that whenever x changes, ConstraintJS kno
 
 
 ![y is invalidated after x changes](http://cjs.from.so/guide/images/x_to_invalid_y.png)
-***`y` is invalidated after `x` changes***
+
+**`y` is invalidated after `x` changes**
 
 
 To invalidate a variable manually, call it's `.invalidate` function.
