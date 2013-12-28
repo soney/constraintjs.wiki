@@ -1,5 +1,3 @@
-##Outline
-
 - [Introduction](wiki/Introduction)
 - [Using ConstraintJS](wiki/Using-ConstraintJS)
 - [Constraint Variables](wiki/Constraint-Variables)
