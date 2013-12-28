@@ -14,4 +14,5 @@ All of ConstraintJS's functionality is accessed through the global `cjs` object.
 Places all of the ConstraintJS functionality into the `ConstraintJS` variable and resets the `cjs` variable to its previous value.
 
 [Next: Constraint Variables](Constraint-Variables)
+
 [Previous: Introduction](Introduction)
