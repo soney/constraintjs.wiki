@@ -9,3 +9,7 @@ c.set(2); // was: 1, now: 2
 .onChange accepts two parameters: callback — the callback function — and maxInterval — the minimum millisecond delay between calls to callback.
 
 .onChange(callback) hooks can be removed with the .offChange(callback) function.
+
+[Next: DOM Bindings](DOM-Bindings)
+
+[Previous: ConstraintJS Internals](ConstraintJS-Internals)
