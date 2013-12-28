@@ -1,6 +1,6 @@
 ConstraintJS uses *constrainable variables* — regular JavaScript variables with wrappers that allow constraints to be added to them.
 
-Any JavaScript object or widget may be turned into a constrainable variable using the `cjs` function with the variable as a parameter. For example:
+Any JavaScript object or widget may be turned into a constrainable variable using the [`cjs`](http://cjs.from.so/api.html#cjs) function with the variable as a parameter. For example:
 
     var x = cjs(1); // x <- 1
 Creates `x`, a constrainable variable whose value is `1`. The `.get()` function fetches the value of a constrainable variable and `.set(value)` sets its value:
