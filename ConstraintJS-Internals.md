@@ -30,3 +30,7 @@ ConstraintJS uses a "pull model" for constraints, meaning that `y` is not recomp
     x.set(11); // x <- 11
     y.get();   // = 12, "recomputing y" printed
 For more details on the exact algorithm, read this paper.
+
+[Next: Detecting Variable Changes](Detecting-Variable-Changes)
+
+[Previous: Constraint Variables](Constraint-Variables)
