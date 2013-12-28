@@ -2,7 +2,7 @@ Template Overview
 ConstraintJS also allows HTML templates to be declared in the syntax of Handlebars.JS or Ember with values that update with the constraint variables. We extend the syntax of Handlebars by allowing states to be included in the template declaration. These templates accept snippets of HTML code with constraint variables that automatically update the values of parameters.
 
 Using Templates
-Templates are created with the cjs.template(templ, env) function. It has two parameters. templ is the template code as either a String or a link to an external template in the form of #my_id if there is an element declared as <script type="cjs/template" id="my_id"></script>. env is the set of variables to use as the environment. If no env variable is passed, cjs.template() returns a function that may be called to generate a template. cjs.template() otherwise returns a DOM element that may be added anywhere in the page.
+Templates are created with the `cjs.createTemplate(templ, env)` function. It has two parameters. templ is the template code as either a String or a link to an external template in the form of `#my_id` if there is an element declared as `<script type="cjs/template" id="my_id"></script>`. env is the set of variables to use as the environment. If no env variable is passed, `cjs.createTemplate()` returns a function that may be called to generate a template. `cjs.createTemplate()` otherwise returns a DOM element that may be added anywhere in the page.
 
     <script id="greeting" type="template/cjs">
         <div>Hello {{firstname}} {{lastname}}</div>
