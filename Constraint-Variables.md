@@ -40,3 +40,4 @@ For a full list, see the [cjs.Constraint API docs](http://cjs.from.so/api.html#c
 
 [Next: ConstraintJS Internals](ConstraintJS-Internals)
 
+[Previous: Using ConstraintJS](Using ConstraintJS)
