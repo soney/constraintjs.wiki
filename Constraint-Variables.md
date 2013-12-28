@@ -18,11 +18,11 @@ Dynamically computed variables can be created by passing a function as the param
     y.get();  // = 3
     x.set(9); // x <- 9
     y.get();  // = 10
-Variable Modifiers
+##Variable Modifiers
 Constrainable variables also have several built-in utility methods to create new dependent variables. For instance, the declaration of y above may seem cumbersome but the same thing can be achieved with:
 
     y = x.add(1);  // y <- x + 1
-In this case, .add() is a built-in function that creates a new constrainable variable. Other built-in functions include:
+In this case, `.add()` is a built-in function that creates a new constrainable variable. Other built-in functions include:
 
 - `.add(...)` — take the sum
 - `.sub(...)` — take the difference
@@ -35,3 +35,6 @@ In this case, .add() is a built-in function that creates a new constrainable var
 - `.lt(x)` — returns if the constraint variable `< x`
 - `.le(x)` — returns if the constraint variable `<= x`
 - `.round()` — rounds the constraint variable to the nearest integer
+
+For a full list, see the [cjs.Constraint API docs](http://cjs.from.so/api.html#cjs.Constraint).
+
