@@ -21,7 +21,7 @@ All of ConstraintJS's functionality is accessed through the global [`cjs`](http:
     var ConstraintJS = cjs.noConflict();
 
 Places all of the ConstraintJS functionality into `ConstraintJS` variable and resets `cjs` to its previous value.
-
+* * *
 [Next: Constraint Variables](Constraint-Variables)
 
 [Previous: Introduction](Introduction)
