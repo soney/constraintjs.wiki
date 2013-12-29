@@ -26,10 +26,11 @@ Transition events are functions that accept a parameter to perform the transitio
 ###Switching States & Adding Transitions
 Although states may be added manually with .set_state(state_name), the encouraged way of transitioning between states is with transitions — pre-defined state changes that take place after some event. fsm.add_transition(event, to_state) adds a transition from the last state added to to_state (string) when the event transition event (described above) occurs:
 
-    var my_fsm = cjs .fsm()
-                 .add_state("idle");
+    var my_fsm = cjs.fsm()
+                    .add_state("idle");
 
-    my_fsm.add_transition(cjs.on("mouseover", block_a);
+    my_fsm.add_transition(cjs.on("mouseover", block_a));
+
 `.add_transition` returns the original FSM (my_fsm in the above example.)
 
 ###Chaining
@@ -42,11 +43,11 @@ ConstraintJS's FSM syntax is designed to support "chaining," a convention in Jav
                     .add_transition(cjs.on("mouseout", block_a), "idle")
                     .starts_at("idle");
 ###FSM Constraints
-Constraint variables may depend on FSMs. To create an FSM-dependent constraint, pass the FSM as the first parameter to cjs and an object with states and their values as the second parameter:
+Constraint variables may depend on FSMs. To create an FSM-dependent constraint, pass the FSM as the first parameter to [cjs.inFSM(fsm, values)](http://cjs.from.so/api/#cjs_inFSM) and an object with states and their values as the second parameter:
 
-    var color = cjs(my_fsm, {
-               "idle":    "black", 
-               "myhover": "yellow"
+    var color = cjs.inFSM(my_fsm, {
+               idle:    "black", 
+               myhover: "yellow"
             });
 * * *
 [Next: Templates](Templates)
