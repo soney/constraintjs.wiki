@@ -51,4 +51,4 @@ Constraint variables may depend on FSMs. To create an FSM-dependent constraint, 
 * * *
 [Next: Templates](Templates)
 
-[Previous: Map Constraints](Map-Constraints)
+[Previous: Array & Map Constraints](Array-&-Map-Constraints)
