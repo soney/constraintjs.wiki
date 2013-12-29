@@ -10,5 +10,6 @@ This tutorial will introduce you to the ConstraintJS library and is meant to be 
 - [Map Constraints](wiki/Map-Constraints)
 - [States & FSMs](wiki/States-&-FSMs)
 - [Templates](wiki/Templates)
+
 * * *
 [ConstraintJS Home](http://cjs.from.so/)
