@@ -1,6 +1,7 @@
 ConstraintJS automatically detects and manages dependencies between constraint variables.
 
 For instance, if `y` is declared as:
+
     y = x.add(1);  // y <- x + 1
 
 Then a **dependency** from `x` to `y` is established, which is illustrated conceptually with an arrow from `x` to `y`:
@@ -12,6 +13,7 @@ Then a **dependency** from `x` to `y` is established, which is illustrated conce
 This dependency lets ConstraintJS know that whenever `x` changes, `y` should also change. When we call:
 
     x.set(9)
+
 `y` and any other variables that depend on `x` are marked as ***invalid***, which means that their values needs to be recomputed:
 
 ![y is invalidated after x changes](http://cjs.from.so/tutorial/images/x_to_invalid_y.png)
@@ -20,9 +22,9 @@ This dependency lets ConstraintJS know that whenever `x` changes, `y` should als
 
 The [`.invalidate()`](http://cjs.from.so/api/#cjs_Constraint_prototype_invalidate) function can be used to manually invalidate a variable ([`.set()`](http://cjs.from.so/api/#cjs_Constraint_prototype_set) automatically invalidates its value).
 
-ConstraintJS uses a "pull model" for constraints, meaning that `y` is not recomputed only when its value is requested; not as soon as it's invalidated. When `y`'s value is not invalid, ConstraintJS caches its value so that it isn't recomputed unnecessarily. To illustrate, consider the following snippet of code, where although `x`'s value changes three times, `y`'s value is only recomputed twice:
+ConstraintJS uses a "pull model" for constraints, meaning that `y` is only recomputed when its value is *requested*; not as soon as it's invalidated. When `y`'s value is valid, ConstraintJS caches its value so that it isn't recomputed unnecessarily. To illustrate, consider the following snippet of code, where although `x`'s value changes three times, `y`'s value is only recomputed twice:
 
-    var y = cjs(function() {
+    var y = cjs.constraint(function() {
         console.log("recomputing y");
         return x.get() + 1;   // y <- x + 1
     });
@@ -34,7 +36,8 @@ ConstraintJS uses a "pull model" for constraints, meaning that `y` is not recomp
     x.set(10); // x <- 10
     x.set(11); // x <- 11
     y.get();   // = 12, "recomputing y" printed
-For more details on the exact algorithm, read this paper.
+
+For the curious, [this paper](http://from.so/papers/StephenOneyUIST2012ConstraintJS.pdf) contains more in-depth details on ConstraintJS's inner mechanics.
 
 [Next: Detecting Variable Changes](Detecting-Variable-Changes)
 
