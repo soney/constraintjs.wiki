@@ -1,4 +1,4 @@
-This tutorial will introduce you to the ConstraintJS library and is meant to be read section-by-section:
+This tutorial will introduce you to the ConstraintJS library and can be ready in order section-by-section:
 
 - [Introduction](wiki/Introduction)
 - [Using ConstraintJS](wiki/Using-ConstraintJS)
