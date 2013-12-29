@@ -37,5 +37,5 @@ Variables are specified using double curly braces (`{{x}}` or `{{y[0]}}` to retu
     {{#each people}}
        <div>Hello {{this.firstname}} {{this.lastname }}</div>
     {{/each}}
-
+* * *
 [Previous: States & FSMs](States-&-FSMs)
