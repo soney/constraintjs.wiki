@@ -12,6 +12,6 @@ The previous sections have gone over some basic ways to create constrainable var
 
 `.onChange(callback)` hooks can be removed with the `.offChange(callback)` function.
 
-[Next: DOM Bindings](DOM-Bindings)
+[Next: Array Constraints](Array-Constraints)
 
-[Previous: ConstraintJS Internals](ConstraintJS-Internals)
+[Previous: DOM Bindings](DOM-Bindings)
