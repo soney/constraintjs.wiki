@@ -1,7 +1,7 @@
 ConstraintJS also allows HTML templates to be declared in the syntax of Handlebars.JS or Ember with values that update with the constraint variables. We extend the syntax of Handlebars by allowing states to be included in the template declaration. These templates accept snippets of HTML code with constraint variables that automatically update the values of parameters.
 
 Using Templates
-Templates are created with the `cjs.createTemplate(templ, env)` function. It has two parameters. `templ` is the template code as either a String or a link to an external template in the form of `#my_id` if there is an element declared as `<script type="cjs/template" id="my_id"></script>`. env is the set of variables to use as the environment. If no env variable is passed, `cjs.createTemplate()` returns a function that may be called to generate a template. `cjs.createTemplate()` otherwise returns a DOM element that may be added anywhere in the page.
+Templates are created with the [`cjs.createTemplate(templ, context)`](http://cjs.from.so/api/#cjs_createTemplate) function. It has two parameters. `templ` is the template code as either a String or a dom element (`<script type="template/cjs"></script>`). `context` is the set of variables to use as the environment. If no `context` is passed in, `cjs.createTemplate()` returns a function that may be called to generate a template. `cjs.createTemplate()` otherwise returns a DOM element that may be added anywhere in the page.
 
     <script id="greeting" type="template/cjs">
         <div>Hello {{firstname}} {{lastname}}</div>
@@ -11,13 +11,11 @@ Templates are created with the `cjs.createTemplate(templ, env)` function. It has
     var fn = cjs("Mary"),
         ln = cjs("Parker");
     cjs.createTemplate("#greeting", {firstname: fn, lastname: ln});
-             
-#Template Syntax
-Create a new template. If `context` is specified, then this function returns a DOM node with the specified template.
-Otherwise, it returns a function that can be called with `context` and `[parent]` to create a new template.
 
-ConstraintJS templates use a (Handlebars)[http://handlebarsjs.com/]. A template can be created with
-`cjs.createTemplate`. The format is described below.
+Templates can be destroyed with [`cjs.destroyTemplate(elem)`](http://cjs.from.so/api/#cjs_destroyTemplate), paused with [`cjs.pauseTemplate(elem)`](http://cjs.from.so/api/#cjs_pauseTemplate), and resumed with [`cjs.resumeTemplate(elem)`](http://cjs.from.so/api/#cjs_resumeTemplate)
+
+#Template Syntax
+ConstraintJS templates use a (Handlebars)[http://handlebarsjs.com/].
 
 ## Basics
 ConstraintJS templates take standard HTML and add some features
