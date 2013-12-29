@@ -25,6 +25,6 @@ When constraints affect some non-DOM property (e.g. RaphaelJS objects or SVG obj
 The above snippet will automatically call `some_other_library.setPosition` whenever `x` or `y` changes.
 
 * * *
-[Next: Array Constraints](Array-Constraints)
+[Next: Array & Map Constraints](Array-&-Map-Constraints)
 
 [Previous: DOM Bindings](DOM-Bindings)
