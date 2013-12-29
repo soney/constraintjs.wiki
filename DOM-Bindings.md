@@ -13,6 +13,6 @@ For example:
     selected.css("background-color", bg_color); // Everything with class selected now has a red background
     bg_color.set("blue"); // Everything with class selected now has a blue background
 
-[Next: Array Constraints](Array-Constraints)
+[Next: Detecting Variable Changes](Detecting-Variable-Changes)
 
-[Previous: Detecting Variable Changes](Detecting-Variable-Changes)
+[Previous: ConstraintJS Internals](ConstraintJS-Internals)
