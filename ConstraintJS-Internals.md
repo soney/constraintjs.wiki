@@ -7,6 +7,7 @@ For instance, if `y` is declared as:
 Then a **dependency** from `x` to `y` is established, which is illustrated conceptually with an arrow from `x` to `y`:
 <center>
 ![y depends on x](http://cjs.from.so/tutorial/images/x_to_y_dependency.png)
+
 y depends on x (think of x's value as flowing to y)
 </center>
 This dependency lets ConstraintJS know that whenever `x` changes, `y` should also change. When we call:
@@ -17,6 +18,7 @@ This dependency lets ConstraintJS know that whenever `x` changes, `y` should als
 
 <center>
 ![y is invalidated after x changes](http://cjs.from.so/tutorial/images/x_to_invalid_y.png)
+
 y is invalidated after x changes
 </center>
 
