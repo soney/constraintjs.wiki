@@ -5,20 +5,20 @@ For instance, if `y` is declared as:
     y = x.add(1);  // y <- x + 1
 
 Then a **dependency** from `x` to `y` is established, which is illustrated conceptually with an arrow from `x` to `y`:
-
+<center>
 ![y depends on x](http://cjs.from.so/tutorial/images/x_to_y_dependency.png)
-
-**`y` depends on `x` (think of `x`'s value as flowing to `y`)**
-
+y depends on x (think of x's value as flowing to y)
+</center>
 This dependency lets ConstraintJS know that whenever `x` changes, `y` should also change. When we call:
 
     x.set(9)
 
 `y` and any other variables that depend on `x` are marked as ***invalid***, which means that their values needs to be recomputed:
 
+<center>
 ![y is invalidated after x changes](http://cjs.from.so/tutorial/images/x_to_invalid_y.png)
-
-**`y` is invalidated after `x` changes**
+y is invalidated after x changes
+</center>
 
 The [`.invalidate()`](http://cjs.from.so/api/#cjs_Constraint_prototype_invalidate) function can be used to manually invalidate a variable ([`.set()`](http://cjs.from.so/api/#cjs_Constraint_prototype_set) automatically invalidates its value).
 
