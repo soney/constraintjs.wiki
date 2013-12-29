@@ -48,6 +48,7 @@ Constraint variables may depend on FSMs. To create an FSM-dependent constraint, 
                "idle":    "black", 
                "myhover": "yellow"
             });
+* * *
 [Next: Templates](Templates)
 
 [Previous: Map Constraints](Map-Constraints)
