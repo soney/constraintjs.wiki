@@ -1,17 +1,24 @@
-CSS and DOM attributes may also be bound to variable values. There are several utility functions to modify their values:
+Constraint variables alone aren't useful until they are connected with some form of output. Usually, this  will be in the form of a *DOM binding* to keep DOM properties in sync with variable values. There are several ways to create DOM bindings:
 
-- `.class(value)` — set the class name of a DOM object
-- `.attr(attr_name,value)` — set any attribute of the DOM obj.
-- `.css(attr_name,value)` — set a CSS attribute of the DOM obj.
-- `.text(value)` — set the text value of a DOM obj.
-- `.val(text)` — set the value of a text input obj.
-- `.children(value)` — set the child nodes of a DOM obj. value may be an array.
+- [`.attr(attr_name,value)`](http://cjs.from.so/api/#cjs_attr) — set any attribute of the DOM obj.
+- [`.children(value)`](http://cjs.from.so/api/#cjs_children) — set the child nodes of a DOM obj. value may be an array.
+- [`.class(value)`](http://cjs.from.so/api/#cjs_class) — set the class name of a DOM object
+- [`.css(attr_name,value)`](http://cjs.from.so/api/#cjs_css) — set a CSS attribute of the DOM obj.
+- [`.text(value)`](http://cjs.from.so/api/#cjs_text) — set the text value of a DOM obj.
+- [`.val(text)`](http://cjs.from.so/api/#cjs_val) — set the value of a text input obj.
 
-For example:
+For example, suppose we have a DOM element named `my_elem` (`my_elem` can be a DOM element, a `NodeList`, a JavaScript array, a ConstraintJS array, or a jQuery object):
 
-    var bg_color = cjs("red");
-    selected.css("background-color", bg_color); // Everything with class selected now has a red background
-    bg_color.set("blue"); // Everything with class selected now has a blue background
+    var bg_color = cjs.constraint("red");
+    var binding = cjs.css(my_elem, bg_color); // my_elem has a red background
+    bg_color.set("blue"); // my_elem now has a blue background
+
+Here, `binding` is a [binding object](http://cjs.from.so/api/#cjs_Binding). This binding object has several operations to modify how it works:
+
+- [`.pause()`](http://cjs.from.so/api/#cjs_Binding_prototype_pause) - pauses the binding, can be resumed with:
+- [`.resume()`](http://cjs.from.so/api/#cjs_Binding_prototype_resume) - resume a paused binding
+- [`.destroy()`](http://cjs.from.so/api/#cjs_Binding_prototype_destroy) - remove the binding
+- [`.throttle(ms)`](http://cjs.from.so/api/#cjs_Binding_prototype_throttle) - require at least `ms` milliseconds between updates to the DOM attribute
 
 [Next: Detecting Variable Changes](Detecting-Variable-Changes)
 
