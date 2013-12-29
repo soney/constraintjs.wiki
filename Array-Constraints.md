@@ -2,4 +2,4 @@ Constrainable variables with arrays as values are treated the same as normal con
 
 [Next: Map Constraints](Map-Constraints)
 
-[Previous: DOM Bindings](DOM-Bindings)
+[Previous: Detecting Variable Changes](Detecting-Variable-Changes)
