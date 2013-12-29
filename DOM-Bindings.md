@@ -19,7 +19,7 @@ Here, `binding` is a [binding object](http://cjs.from.so/api/#cjs_Binding). This
 - [`.resume()`](http://cjs.from.so/api/#cjs_Binding_prototype_resume) - resume a paused binding
 - [`.destroy()`](http://cjs.from.so/api/#cjs_Binding_prototype_destroy) - remove the binding
 - [`.throttle(ms)`](http://cjs.from.so/api/#cjs_Binding_prototype_throttle) - require at least `ms` milliseconds between updates to the DOM attribute
-
+* * *
 [Next: Detecting Variable Changes](Detecting-Variable-Changes)
 
 [Previous: ConstraintJS Internals](ConstraintJS-Internals)
