@@ -7,9 +7,7 @@ Many applications are state-oriented — appearing and behaving differently in d
 
     my_fsm.addState("idle");
 
-`.add_transition` returns the original FSM (my_fsm in the above example.)
-
-[`.startsAt(state_name)`](http://cjs.from.so/api/#cjs_FSM_prototype_startsAt) specifies the initial state of the FSM.
+`.add_transition` returns the original FSM (my_fsm in the above example.) [`.startsAt(state_name)`](http://cjs.from.so/api/#cjs_FSM_prototype_startsAt) specifies the initial state of the FSM.
     
     my_fsm.startsAt("idle");
 
@@ -24,7 +22,7 @@ Transition events — or events on which transitions occur — are created with 
 Transition events are functions that accept a parameter to perform the transition, allowing custom transition events to be created. For example, `cjs.on("mousedown", my_div)` is equivalent to:
 
     function(do_transition) {
-	my_div.addEventListener("mousedown", do_transition);
+        my_div.addEventListener("mousedown", do_transition);
     }
 
 ###Switching States & Adding Transitions
@@ -41,11 +39,11 @@ Although states may be added manually with .set_state(state_name), the encourage
 ConstraintJS's FSM syntax is designed to support "chaining," a convention in JavaScript where an object property performs an operation on that object and returns the object back. For instance:
 
     var my_fsm = cjs.fsm()
-                    .add_state("idle")
-                    .add_transition(cjs.on("mouseover", block_a), "myhover")        
-                    .add_state("myhover")
-                    .add_transition(cjs.on("mouseout", block_a), "idle")
-                    .starts_at("idle");
+                    .addState("idle")
+                    .addTransition(cjs.on("mouseover", block_a), "myhover")        
+                    .addState("myhover")
+                    .addTransition(cjs.on("mouseout", block_a), "idle")
+                    .startsAt("idle");
 
 ###FSM Constraints
 Constraint variables may depend on FSMs. To create an FSM-dependent constraint, pass the FSM as the first parameter to [cjs.inFSM(fsm, values)](http://cjs.from.so/api/#cjs_inFSM) and an object with states and their values as the second parameter:
