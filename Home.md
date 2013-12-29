@@ -1,3 +1,5 @@
+This tutorial will introduce you to the ConstraintJS library and is meant to be read section-by-section:
+
 - [Introduction](wiki/Introduction)
 - [Using ConstraintJS](wiki/Using-ConstraintJS)
 - [Constraint Variables](wiki/Constraint-Variables)
@@ -8,3 +10,5 @@
 - [Map Constraints](wiki/Map-Constraints)
 - [States & FSMs](wiki/States-&-FSMs)
 - [Templates](wiki/Templates)
+* * *
+[ConstraintJS Home](http://cjs.from.so/)
