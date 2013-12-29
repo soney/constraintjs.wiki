@@ -36,7 +36,7 @@ In this case, [`.add()`](http://cjs.from.so/api/#cjs_Constraint_prototype_add) i
 - [`.lt(x)`](http://cjs.from.so/api/#cjs_Constraint_prototype_lt) — returns if the constraint variable `< x`
 - [`.le(x)`](http://cjs.from.so/api/#cjs_Constraint_prototype_le) — returns if the constraint variable `<= x`
 - [`.round()`](http://cjs.from.so/api/#cjs_Constraint_prototype_round) — rounds the constraint variable to the nearest integer
-- [`.sin()`](http://cjs.from.so/api/#cjs_Constraint_prototype_sin) — returns Math.sin(this)
+- [`.sin()`](http://cjs.from.so/api/#cjs_Constraint_prototype_sin) — returns `Math.sin(this)`
 
 For a full list of modifier functions, see the [cjs.Constraint API docs](http://cjs.from.so/api.html#cjs_Constraint).
 
