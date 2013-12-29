@@ -21,7 +21,7 @@ Here, `binding` is a [binding object](http://cjs.from.so/api/#cjs_Binding). This
 - [`.throttle(ms)`](http://cjs.from.so/api/#cjs_Binding_prototype_throttle) - require at least `ms` milliseconds between updates to the DOM attribute
 
 ###Input Value Constraints
-Related to bindings are *input value constraints*. Input value constraints are constraints whose values are bound to the value of an <input> element. [cjs.inputValue(elem)](http://cjs.from.so/api/#cjs_inputValue) creates an input value constraint. For instance, suppose `my_input_elem` is an <input> element.
+Related to bindings are *input value constraints*. Input value constraints are constraints whose values are bound to the value of an `<input>` element. [cjs.inputValue(elem)](http://cjs.from.so/api/#cjs_inputValue) creates an input value constraint. For instance, suppose `my_input_elem` is an `<input>` element.
 
     var input_val = cjs.inputValue(my_input_elem);
 
