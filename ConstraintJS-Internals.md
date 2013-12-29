@@ -39,6 +39,6 @@ ConstraintJS uses a "pull model" for constraints, meaning that `y` is only recom
 
 For the curious, [this academic paper](http://from.so/papers/StephenOneyUIST2012ConstraintJS.pdf) contains more in-depth details on ConstraintJS's inner mechanics.
 
-[Next: Detecting Variable Changes](Detecting-Variable-Changes)
+[Next: DOM Bindings](DOM-Bindings)
 
 [Previous: Constraint Variables](Constraint-Variables)
