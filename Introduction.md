@@ -15,3 +15,5 @@ With ConstraintJS, this relationship would be expressed by declaring `x` as a *c
 Now, whenever `x` changes, `y`'s value automatically updates with it. ConstraintJS allows constraints to be declared between variables, DOM attributes, CSS properties, and more.
 * * *
 [Next: Using ConstraintJS](Using-ConstraintJS)
+
+gooba gooba, better edit this out
