@@ -16,7 +16,6 @@ It also includes the special methods:
     arr.push(4);
     arr.length(); // 4
     arr.toArray(); // [1,2,3,4]
-
 ####Maps
 
 [`cjs.map(obj)`](http://cjs.from.so/api/#cjs_map) creates a [Map constraint](http://cjs.from.so/api/#cjs_MapConstraint), which adds a constraint wrapper to a standard object with key/value pairs. It contains a number of [methods](http://cjs.from.so/api/#cjs_MapConstraint), including:
@@ -38,7 +37,6 @@ It also includes the special methods:
     m.item('x'); // 1
     m.item('z', 3);
     m.keys(); // ['x','y','z']
-
 * * *
 [Next: States & FSMs](States-&-FSMs)
 
