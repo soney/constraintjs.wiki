@@ -8,7 +8,7 @@ It also includes the special methods:
 - [`.item(index)`](http://cjs.from.so/api/#cjs_ArrayConstraint_prototype_item) to **get** the item at `index`
 - [`.item(index, val)`](http://cjs.from.so/api/#cjs_ArrayConstraint_prototype_item) to **set** the item at `index` to `val`
 - [`.itemConstraint(index)`](http://cjs.from.so/api/#cjs_ArrayConstraint_prototype_itemConstraint) to create a constraint whose value is always the array's value at `index`
-- [.toArray()](http://cjs.from.so/api/#cjs_ArrayConstraint_prototype_toArray) converts this array to a JavaScript array
+- [`.toArray()`](http://cjs.from.so/api/#cjs_ArrayConstraint_prototype_toArray) converts this array to a JavaScript array
 
     var arr = cjs.array({
                   value: [1,2,3]
