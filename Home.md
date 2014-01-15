@@ -6,8 +6,7 @@ This tutorial will introduce you to the ConstraintJS library and can be read in 
 - [ConstraintJS Internals](wiki/ConstraintJS-Internals)
 - [DOM Bindings](wiki/DOM-Bindings)
 - [Detecting Variable Changes](wiki/Detecting-Variable-Changes)
-- [Array Constraints](wiki/Array-Constraints)
-- [Map Constraints](wiki/Map-Constraints)
+- [Array & Map Constraints](wiki/Array-Constraints)
 - [States & FSMs](wiki/States-&-FSMs)
 - [Templates](wiki/Templates)
 
