@@ -10,6 +10,7 @@ It also includes the special methods:
 - [`.itemConstraint(index)`](http://cjs.from.so/api/#cjs_ArrayConstraint_prototype_itemConstraint) to create a constraint whose value is always the array's value at `index`
 - [`.toArray()`](http://cjs.from.so/api/#cjs_ArrayConstraint_prototype_toArray) converts this array to a JavaScript array
 
+
     var arr = cjs.array({
                   value: [1,2,3]
               });
@@ -17,7 +18,6 @@ It also includes the special methods:
     arr.length(); // 4
     arr.toArray(); // [1,2,3,4]
 ####Maps
-
 [`cjs.map(obj)`](http://cjs.from.so/api/#cjs_map) creates a [Map constraint](http://cjs.from.so/api/#cjs_MapConstraint), which adds a constraint wrapper to a standard object with key/value pairs. It contains a number of [methods](http://cjs.from.so/api/#cjs_MapConstraint), including:
 
 - [`.clear()`](http://cjs.from.so/api/#cjs_ArrayConstraint_prototype_clear) to clear every key/value pair
