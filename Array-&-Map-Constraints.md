@@ -10,6 +10,7 @@ It also includes the special methods:
 - [`.itemConstraint(index)`](http://cjs.from.so/api/#cjs_ArrayConstraint_prototype_itemConstraint) to create a constraint whose value is always the array's value at `index`
 - [`.toArray()`](http://cjs.from.so/api/#cjs_ArrayConstraint_prototype_toArray) converts this array to a JavaScript array
 
+Example:
 
     var arr = cjs.array({
                   value: [1,2,3]
@@ -30,6 +31,8 @@ It also includes the special methods:
 - [`.remove(key)`](http://cjs.from.so/api/#cjs_MapConstraint_prototype_remove) to unset the value for key `key`
 - [`.size()`](http://cjs.from.so/api/#cjs_MapConstraint_prototype_size) to get the number of entries
 - [`.toObject()`](http://cjs.from.so/api/#cjs_MapConstraint_prototype_toObject) to convert the map to a JavaScript object
+
+Example:
 
     var m = cjs.map({
                 value: {x: 1, y: 2}
