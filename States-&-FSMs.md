@@ -12,7 +12,7 @@ Many applications are state-oriented — appearing and behaving differently in d
     my_fsm.startsAt("idle");
 
 #####Transition Events
-Transition events — or events on which transitions occur — are created with the [`cjs.on(event_name, dom_element)`](http://cjs.from.so/api/#cjs_on) function. `event_name` is a standard JavaScript DOM event and dom_element is the DOM element to which that event is occurring. For example:
+Transition events — or events on which transitions occur — are created with the [`cjs.on(event_name, dom_element)`](http://cjs.from.so/api/#cjs_on) function. `event_name` is a standard JavaScript DOM event and `dom_element` is the DOM element to which that event is occurring. For example:
     cjs.on("mousedown", my_div)
 
 #####Guards
