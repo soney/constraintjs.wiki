@@ -26,14 +26,14 @@ Transition events are functions that accept a parameter to perform the transitio
     }
 
 ###Switching States & Adding Transitions
-Although states may be added manually with .set_state(state_name), the encouraged way of transitioning between states is with transitions — pre-defined state changes that take place after some event. [`fsm.addTransition(event, to_state)`](http://cjs.from.so/api/#cjs_FSM_prototype_addTransition) adds a transition from the last state added to `to_state` (string) when the `event` transition event (described above) occurs:
+Although states may be set manually with ._setState(state_name), the encouraged way of transitioning between states is with transitions — pre-defined state changes that take place after some event. [`fsm.addTransition(event, to_state)`](http://cjs.from.so/api/#cjs_FSM_prototype_addTransition) adds a transition from the last state added to `to_state` (string) when the `event` transition event (described above) occurs:
 
     var my_fsm = cjs.fsm()
                     .add_state("idle");
 
     my_fsm.addTransition(cjs.on("mouseover", block_a));
 
-`.add_transition` returns the original FSM (my_fsm in the above example.)
+`.addTransition` returns the original FSM (my_fsm in the above example.)
 
 ###Chaining
 ConstraintJS's FSM syntax is designed to support "chaining," a convention in JavaScript where an object property performs an operation on that object and returns the object back. For instance:
