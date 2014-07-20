@@ -7,7 +7,7 @@ Many applications are state-oriented — appearing and behaving differently in d
 
     my_fsm.addState("idle");
 
-`.add_transition` returns the original FSM (my_fsm in the above example.) [`.startsAt(state_name)`](http://cjs.from.so/api/#cjs_FSM_prototype_startsAt) specifies the initial state of the FSM.
+`.addState` returns the original FSM (my_fsm in the above example.) [`.startsAt(state_name)`](http://cjs.from.so/api/#cjs_FSM_prototype_startsAt) specifies the initial state of the FSM.
     
     my_fsm.startsAt("idle");
 
