@@ -12,7 +12,7 @@ ConstraintJS also allows HTML templates to be declared in the syntax of Handleba
 Templates can be destroyed with [`cjs.destroyTemplate(elem)`](http://cjs.from.so/api/#cjs_destroyTemplate), paused with [`cjs.pauseTemplate(elem)`](http://cjs.from.so/api/#cjs_pauseTemplate), and resumed with [`cjs.resumeTemplate(elem)`](http://cjs.from.so/api/#cjs_resumeTemplate)
 
 #Template Syntax
-ConstraintJS templates use a (Handlebars)[http://handlebarsjs.com/].
+ConstraintJS templates use [Handlebars](http://handlebarsjs.com/).
 
 ## Basics
 ConstraintJS templates take standard HTML and add some features
